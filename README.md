@@ -33,28 +33,18 @@ Prototype
 
 Figma Link: https://www.figma.com/make/ktn71GXcM0ZrP0MVHIOXRE/CampusConnect-Student-Hub?t=WlxtuiennLdb1jeu-1&code-node-id=0-6
 
-📱 Application Screenshots
+Application Screenshots
 
-1. Home Page
+Home Page
 
-"Home Page" (Home.page.png)
+<img src="./home-page.png" width="300">Campus Updates
 
-2. Campus Updates
+<img src="./campus-updates.png" width="300">Campus Events
 
-"Campus Updates" (campusupdates.png)
+<img src="./campus-events.png" width="300">Lost & Found
 
-3. Campus Events
+<img src="./lost-found.png" width="300">My Tasks
 
-"Campus Events" (campusevent.screen.png)
+<img src="./my-tasks.png" width="300">Student Profile
 
-4. Lost & Found
-
-"Lost and Found" (lost&found.screen.png)
-
-5. My Tasks
-
-"My Tasks" (mytask.screen.png)
-
-6. Student Profile
-
-"Student Profile" (profile.screen.png)
+<img src="./profile.png" width="300">
