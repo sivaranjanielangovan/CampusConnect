@@ -31,8 +31,30 @@ Project Status
 
 Prototype
 
-Figma Link: Coming Soon
+Figma Link: https://www.figma.com/make/ktn71GXcM0ZrP0MVHIOXRE/CampusConnect-Student-Hub?t=WlxtuiennLdb1jeu-1&code-node-id=0-6
 
-Author
+📱 Application Screenshots
 
-Jalyni
+1. Home Page
+
+"Home Page" (Home.page.png)
+
+2. Campus Updates
+
+"Campus Updates" (campusupdates.png)
+
+3. Campus Events
+
+"Campus Events" (campusevent.screen.png)
+
+4. Lost & Found
+
+"Lost and Found" (lost&found.screen.png)
+
+5. My Tasks
+
+"My Tasks" (mytask.screen.png)
+
+6. Student Profile
+
+"Student Profile" (profile.screen.png)
