@@ -35,16 +35,17 @@ Figma Link: https://www.figma.com/make/ktn71GXcM0ZrP0MVHIOXRE/CampusConnect-Stud
 
 Application Screenshots
 
-Home Page
+![Home Page](./Home.page.png)
 
-<img src="./home-page.png" width="300">Campus Updates
+![Campus Updates](./campusupdates.png)
 
-<img src="./campus-updates.png" width="300">Campus Events
+![Campus Events](./campusevent.screen.png)
 
-<img src="./campus-events.png" width="300">Lost & Found
+![Lost and Found](./lost%26found.screen.png)
 
-<img src="./lost-found.png" width="300">My Tasks
+![My Tasks](./mytask.screen.png)
 
-<img src="./my-tasks.png" width="300">Student Profile
+![Profile](./profile.screen.png)
 
-<img src="./profile.png" width="300">
+Application Screenshots
+
